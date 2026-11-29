@@ -1002,6 +1002,11 @@ vaniglia-21.1.0-cx:
 
 # ./input_files/10-GE-Proton.yml
 # -----------------------
+ge-proton11-15:
+  Category: runners
+  Sub-category: proton
+  Channel: stable
+  Date: '1795928847'
 ge-proton11-14:
   Category: runners
   Sub-category: proton
