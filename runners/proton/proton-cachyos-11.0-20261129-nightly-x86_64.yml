@@ -1,0 +1,10 @@
+Name: proton-cachyos-11.0-20261129-nightly-x86_64
+Provider: CachyOS
+Maintainer: CI
+Channel: stable
+File:
+- file_name: proton-cachyos-11.0-20261129-base-234-gfc589a6b-x86_64.tar.xz
+  url: https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261129-nightly/proton-cachyos-11.0-20261129-base-234-gfc589a6b-x86_64.tar.xz
+  file_checksum: 829977cb302573efde76a5e06cf203ea
+  file_size: 353046160
+  rename: proton-cachyos-11.0-20261129-base-234-gfc589a6b-x86_64.tar.xz

@@ -1,0 +1,10 @@
+Name: vkd3d-proton-3.2
+Provider: HansKristian-Work
+Maintainer: CI
+Channel: stable
+File:
+- file_name: vkd3d-proton-3.2.tar.gz
+  url: https://github.com/bottlesdevs/components/releases/download/vkd3d-proton-3.2/vkd3d-proton-3.2.tar.gz
+  file_checksum: 1ff14c75b969227dd485c9dd6d978f93
+  file_size: 5828647
+  rename: vkd3d-proton-3.2.tar.gz

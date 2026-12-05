@@ -1,0 +1,10 @@
+Name: proton-cachyos-11.0-20261201-nightly-x86_64
+Provider: CachyOS
+Maintainer: CI
+Channel: stable
+File:
+- file_name: proton-cachyos-11.0-20261201-base-236-g8ad9f9f7-x86_64.tar.xz
+  url: https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261201-nightly/proton-cachyos-11.0-20261201-base-236-g8ad9f9f7-x86_64.tar.xz
+  file_checksum: fbfbb2ac2a491748bf34c51616466452
+  file_size: 353076672
+  rename: proton-cachyos-11.0-20261201-base-236-g8ad9f9f7-x86_64.tar.xz

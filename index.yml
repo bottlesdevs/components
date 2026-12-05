@@ -1002,6 +1002,11 @@ vaniglia-21.1.0-cx:
 
 # ./input_files/10-GE-Proton.yml
 # -----------------------
+ge-proton11-16:
+  Category: runners
+  Sub-category: proton
+  Channel: stable
+  Date: '1796087487'
 ge-proton11-15:
   Category: runners
   Sub-category: proton
@@ -1647,6 +1652,21 @@ ge-proton7-4:
 
 # ./input_files/11-kron4ek.yml
 # -----------------------
+kron4ek-wine-11.23-amd64:
+  Category: runners
+  Sub-category: wine
+  Channel: stable
+  Date: '1795976528'
+kron4ek-wine-11.23-staging-amd64:
+  Category: runners
+  Sub-category: wine
+  Channel: stable
+  Date: '1795976542'
+kron4ek-wine-11.23-staging-tkg-amd64:
+  Category: runners
+  Sub-category: wine
+  Channel: stable
+  Date: '1795976555'
 kron4ek-wine-proton-11.0-3-amd64:
   Category: runners
   Sub-category: wine
@@ -3519,10 +3539,10 @@ kron4ek-wine-6.3-proton-experimental-1b31393-amd64:
 
 # ./input_files/13-vkd3d-proton.yml
 # -----------------------
-vkd3d-proton-3.1-2-71cae09:
+vkd3d-proton-3.2:
   Category: vkd3d
-  Channel: unstable
-  Date: '1795618168'
+  Channel: stable
+  Date: '1796396826'
 vkd3d-proton-3.1:
   Category: vkd3d
   Channel: stable
@@ -3884,6 +3904,26 @@ proton-em-10.0-32:
 
 # ./input_files/19-proton-cachyos.yml
 # -----------------------
+proton-cachyos-11.0-20261201-nightly-x86_64_v3:
+  Category: runners
+  Sub-category: proton
+  Channel: stable
+  Date: '1796155268'
+proton-cachyos-11.0-20261201-nightly-x86_64:
+  Category: runners
+  Sub-category: proton
+  Channel: stable
+  Date: '1796155230'
+proton-cachyos-11.0-20261129-nightly-x86_64_v3:
+  Category: runners
+  Sub-category: proton
+  Channel: stable
+  Date: '1796052012'
+proton-cachyos-11.0-20261129-nightly-x86_64:
+  Category: runners
+  Sub-category: proton
+  Channel: stable
+  Date: '1796052014'
 proton-cachyos-11.0-20261125-nightly-x86_64_v3:
   Category: runners
   Sub-category: proton
