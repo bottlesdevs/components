@@ -3904,6 +3904,16 @@ proton-em-10.0-32:
 
 # ./input_files/19-proton-cachyos.yml
 # -----------------------
+proton-cachyos-11.0-20261203-nightly-x86_64_v3:
+  Category: runners
+  Sub-category: proton
+  Channel: stable
+  Date: '1796474721'
+proton-cachyos-11.0-20261203-nightly-x86_64:
+  Category: runners
+  Sub-category: proton
+  Channel: stable
+  Date: '1796474719'
 proton-cachyos-11.0-20261201-nightly-x86_64_v3:
   Category: runners
   Sub-category: proton
