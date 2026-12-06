@@ -1,0 +1,10 @@
+Name: d7vk-v2.5
+Provider: WinterSnowfall
+Maintainer: CI
+Channel: stable
+File:
+- file_name: d7vk-v2.5.zip
+  url: https://github.com/WinterSnowfall/d7vk/releases/download/v2.5/d7vk-v2.5.zip
+  file_checksum: b5f474e4ab17a9585934b2c2d232ba29
+  file_size: 3493657
+  rename: d7vk-v2.5.zip
