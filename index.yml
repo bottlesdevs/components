@@ -1002,6 +1002,11 @@ vaniglia-21.1.0-cx:
 
 # ./input_files/10-GE-Proton.yml
 # -----------------------
+ge-proton11-17:
+  Category: runners
+  Sub-category: proton
+  Channel: stable
+  Date: '1796544507'
 ge-proton11-16:
   Category: runners
   Sub-category: proton
@@ -3987,6 +3992,10 @@ proton-cachyos-11.0-20260703-slr-x86_64:
 
 # ./input_files/20-d7vk.yml
 # -----------------------
+d7vk-v2.5:
+  Category: d7vk
+  Channel: stable
+  Date: '1796488838'
 d7vk-v2.4:
   Category: d7vk
   Channel: stable
