@@ -3609,6 +3609,10 @@ vkd3d-proton-2.5:
 
 # ./input_files/14-dxvk.yml
 # -----------------------
+dxvk-3.2.1:
+  Category: dxvk
+  Channel: stable
+  Date: '1796737056'
 dxvk-3.2:
   Category: dxvk
   Channel: stable
