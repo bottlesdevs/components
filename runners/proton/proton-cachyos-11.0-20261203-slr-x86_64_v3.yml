@@ -1,0 +1,10 @@
+Name: proton-cachyos-11.0-20261203-slr-x86_64_v3
+Provider: CachyOS
+Maintainer: CI
+Channel: stable
+File:
+- file_name: proton-cachyos-11.0-20261203-slr-x86_64_v3.tar.xz
+  url: https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-slr/proton-cachyos-11.0-20261203-slr-x86_64_v3.tar.xz
+  file_checksum: ba959a1b025e4f3595349abd38acd7b4
+  file_size: 359042732
+  rename: proton-cachyos-11.0-20261203-slr-x86_64_v3.tar.xz
