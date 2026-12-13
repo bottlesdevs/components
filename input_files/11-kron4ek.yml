@@ -1,3 +1,8 @@
+kron4ek-wine-12.0-rc2-staging-amd64:
+  Category: runners
+  Sub-category: wine
+  Channel: stable
+  Date: '1797107630'
 kron4ek-wine-12.0-rc2-staging-tkg-amd64:
   Category: runners
   Sub-category: wine
