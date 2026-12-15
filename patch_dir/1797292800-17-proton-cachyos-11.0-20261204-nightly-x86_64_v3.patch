@@ -1,0 +1,29 @@
+diff --git a/input_files/19-proton-cachyos.yml b/input_files/19-proton-cachyos.yml
+index b422b27..70a7db9 100644
+--- a/input_files/19-proton-cachyos.yml
++++ b/input_files/19-proton-cachyos.yml
+@@ -1,3 +1,8 @@
++proton-cachyos-11.0-20261204-nightly-x86_64_v3:
++  Category: runners
++  Sub-category: proton
++  Channel: stable
++  Date: '1797270211'
+ proton-cachyos-11.0-20261203-slr-x86_64_v3:
+   Category: runners
+   Sub-category: proton
+diff --git a/runners/proton/proton-cachyos-11.0-20261204-nightly-x86_64_v3.yml b/runners/proton/proton-cachyos-11.0-20261204-nightly-x86_64_v3.yml
+new file mode 100644
+index 0000000..35d66de
+--- /dev/null
++++ b/runners/proton/proton-cachyos-11.0-20261204-nightly-x86_64_v3.yml
+@@ -0,0 +1,10 @@
++Name: proton-cachyos-11.0-20261204-nightly-x86_64_v3
++Provider: CachyOS
++Maintainer: CI
++Channel: stable
++File:
++- file_name: proton-cachyos-11.0-20261204-base-6-g495baa97-x86_64_v3.tar.xz
++  url: https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261204-nightly/proton-cachyos-11.0-20261204-base-6-g495baa97-x86_64_v3.tar.xz
++  file_checksum: 0cc25e0d27a3b08508f69480acdddd42
++  file_size: 353059532
++  rename: proton-cachyos-11.0-20261204-base-6-g495baa97-x86_64_v3.tar.xz
