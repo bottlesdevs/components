@@ -1,3 +1,8 @@
+proton-cachyos-11.0-20261205-nightly-x86_64:
+  Category: runners
+  Sub-category: proton
+  Channel: stable
+  Date: '1797438295'
 proton-cachyos-11.0-20261204-nightly-x86_64_v3:
   Category: runners
   Sub-category: proton
