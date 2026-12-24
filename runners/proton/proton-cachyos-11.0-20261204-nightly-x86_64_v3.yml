@@ -1,0 +1,10 @@
+Name: proton-cachyos-11.0-20261204-nightly-x86_64_v3
+Provider: CachyOS
+Maintainer: CI
+Channel: stable
+File:
+- file_name: proton-cachyos-11.0-20261204-base-6-g495baa97-x86_64_v3.tar.xz
+  url: https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261204-nightly/proton-cachyos-11.0-20261204-base-6-g495baa97-x86_64_v3.tar.xz
+  file_checksum: 0cc25e0d27a3b08508f69480acdddd42
+  file_size: 353059532
+  rename: proton-cachyos-11.0-20261204-base-6-g495baa97-x86_64_v3.tar.xz
