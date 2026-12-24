@@ -1002,6 +1002,11 @@ vaniglia-21.1.0-cx:
 
 # ./input_files/10-GE-Proton.yml
 # -----------------------
+ge-proton11-19:
+  Category: runners
+  Sub-category: proton
+  Channel: stable
+  Date: '1797276060'
 ge-proton11-18:
   Category: runners
   Sub-category: proton
@@ -3754,6 +3759,10 @@ dxvk-1.7.3:
 
 # ./input_files/15-dxvk-async.yml
 # -----------------------
+dxvk-gplasync-v3.2.1-1:
+  Category: dxvk
+  Channel: stable
+  Date: '1797679447'
 dxvk-gplasync-v3.1.1-1:
   Category: dxvk
   Channel: stable
@@ -3933,6 +3942,26 @@ proton-em-10.0-32:
 
 # ./input_files/19-proton-cachyos.yml
 # -----------------------
+proton-cachyos-11.0-20261205-nightly-x86_64_v3:
+  Category: runners
+  Sub-category: proton
+  Channel: stable
+  Date: '1797438286'
+proton-cachyos-11.0-20261205-nightly-x86_64:
+  Category: runners
+  Sub-category: proton
+  Channel: stable
+  Date: '1797438295'
+proton-cachyos-11.0-20261204-nightly-x86_64_v3:
+  Category: runners
+  Sub-category: proton
+  Channel: stable
+  Date: '1797270211'
+proton-cachyos-11.0-20261204-nightly-x86_64:
+  Category: runners
+  Sub-category: proton
+  Channel: stable
+  Date: '1797270209'
 proton-cachyos-11.0-20261203-slr-x86_64_v3:
   Category: runners
   Sub-category: proton
