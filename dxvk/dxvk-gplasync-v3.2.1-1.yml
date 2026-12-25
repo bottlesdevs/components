@@ -1,0 +1,10 @@
+Name: dxvk-gplasync-v3.2.1-1
+Provider: Ph42oN
+Maintainer: CI
+Channel: stable
+File:
+- file_name: dxvk-gplasync-v3.2.1-1.tar.gz?ref_type=heads
+  url: https://gitlab.com/Ph42oN/dxvk-gplasync/-/raw/main/releases/dxvk-gplasync-v3.2.1-1.tar.gz?ref_type=heads
+  file_checksum: dd836c4fe59f61b4fdd39fd05e3a9022
+  file_size: 18680744
+  rename: dxvk-gplasync-v3.2.1-1.tar.gz?ref_type=heads
