@@ -1,0 +1,19 @@
+Name: soda-11.0-42-experimental
+Provider: bottlesdevs
+Maintainer: CI
+Channel: unstable
+File:
+- file_name: soda-11.0-42-experimental-x86_64.tar.xz
+  url: https://github.com/bottlesdevs/wine/releases/download/soda-11.0-42-experimental/soda-11.0-42-experimental-x86_64.tar.xz
+  file_checksum: ff8b51cf3672e63b51b0a8d5da8875de
+  file_size: 222750992
+  rename: soda-11.0-42-experimental-x86_64.tar.xz
+  architecture: x86_64
+  platform: linux
+- file_name: soda-11.0-42-experimental-aarch64.tar.xz
+  url: https://github.com/bottlesdevs/wine/releases/download/soda-11.0-42-experimental/soda-11.0-42-experimental-aarch64.tar.xz
+  file_checksum: 5cd66bc0d57a5438bc223bd4cabf7793
+  file_size: 229349472
+  rename: soda-11.0-42-experimental-aarch64.tar.xz
+  architecture: aarch64
+  platform: linux
