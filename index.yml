@@ -1042,6 +1042,11 @@ vaniglia-21.1.0-cx:
 
 # ./input_files/10-GE-Proton.yml
 # -----------------------
+ge-proton11-20:
+  Category: runners
+  Sub-category: proton
+  Channel: stable
+  Date: '1798252734'
 ge-proton11-19:
   Category: runners
   Sub-category: proton
@@ -3674,6 +3679,10 @@ vkd3d-proton-2.5:
 
 # ./input_files/14-dxvk.yml
 # -----------------------
+dxvk-3.2.1-1-a7345f7:
+  Category: dxvk
+  Channel: unstable
+  Date: '1798540920'
 dxvk-3.2.1:
   Category: dxvk
   Channel: stable
