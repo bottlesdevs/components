@@ -1,0 +1,10 @@
+Name: dxvk-3.2.1-1-a7345f7
+Provider: doitsujin
+Maintainer: CI
+Channel: unstable
+File:
+- file_name: dxvk-3.2.1-1-a7345f7.tar.gz
+  url: https://github.com/bottlesdevs/components/releases/download/dxvk-3.2.1-1-a7345f7/dxvk-3.2.1-1-a7345f7.tar.gz
+  file_checksum: 5fa363072b4b3d9b2b9dac224e544688
+  file_size: 31428525
+  rename: dxvk-3.2.1-1-a7345f7.tar.gz
